@@ -44,6 +44,7 @@ For a more in-depth comparison of these tools, please see our [Google Spreadshee
 
 Closed source unless indicated otherwise.
 
+- [Beamfar][] :beer:
 - [Distill][]
 - Distill Web Monitor browser extension. [Chrome][distill-chrome] - [Firefox][distill-ff]. (Formerly Alertbox.)
 - [changed.online][]
@@ -112,4 +113,5 @@ related or neighboring rights to this work.
    [timemachine-code]: https://bitbucket.org/metamorfozis/news
    [website-change-monitor]: https://github.com/JuanmaMenendez/website-change-monitor
    [changedetection.io]: https://changedetection.io/
+   [beamfar]: https://beamfar.com/
 
