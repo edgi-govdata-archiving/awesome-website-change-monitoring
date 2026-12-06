@@ -56,6 +56,7 @@ Closed source unless indicated otherwise.
 - [PageFreezer][]
 - [PageCrawl][]
 - [TheWebWatcher][] :beer:
+- [ViewMend][] Has plugins for WordPress, Drupal, Joomla and TYPO3 that record what was updated.
 - [VisualPing][] Has [chrome browser extension][visualping-chrome].
 - [Wachete][]
 - [WatchThatPage][]
@@ -112,4 +113,5 @@ related or neighboring rights to this work.
    [timemachine-code]: https://bitbucket.org/metamorfozis/news
    [website-change-monitor]: https://github.com/JuanmaMenendez/website-change-monitor
    [changedetection.io]: https://changedetection.io/
+   [viewmend]: https://viewmend.com/site-tracker
 
