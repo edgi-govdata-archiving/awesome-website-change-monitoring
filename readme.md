@@ -55,6 +55,7 @@ Closed source unless indicated otherwise.
 - [OnWebChange][]
 - [PageFreezer][]
 - [PageCrawl][]
+- [SaaS Pricing & Changelog Monitor][saas-pricing-monitor]. Hosted Apify Actor that diffs competitor SaaS pricing pages and changelogs run over run; HTTP-only, no LLM cost.
 - [TheWebWatcher][] :beer:
 - [VisualPing][] Has [chrome browser extension][visualping-chrome].
 - [Wachete][]
@@ -112,4 +113,4 @@ related or neighboring rights to this work.
    [timemachine-code]: https://bitbucket.org/metamorfozis/news
    [website-change-monitor]: https://github.com/JuanmaMenendez/website-change-monitor
    [changedetection.io]: https://changedetection.io/
-
+   [saas-pricing-monitor]: https://apify.com/heralded_bounty/apify-saas-pricing-monitor
