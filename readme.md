@@ -44,6 +44,7 @@ For a more in-depth comparison of these tools, please see our [Google Spreadshee
 
 Closed source unless indicated otherwise.
 
+- [CaptureBatch][]
 - [Distill][]
 - Distill Web Monitor browser extension. [Chrome][distill-chrome] - [Firefox][distill-ff]. (Formerly Alertbox.)
 - [changed.online][]
@@ -82,6 +83,7 @@ related or neighboring rights to this work.
    [klaxon-code]: https://github.com/themarshallproject/klaxon
    [pagelyzer]: http://pagelyzer.openpreservation.org/
    [pagelyzer-code]: https://github.com/openpreserve/pagelyzer
+   [capturebatch]: https://capturebatch.com/
    [changeflow]: https://changeflow.com/
    [trackly]: https://trackly.io/stay
    [fluxguard]: https://fluxguard.com/
