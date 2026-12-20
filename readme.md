@@ -52,6 +52,7 @@ Closed source unless indicated otherwise.
 - [ChangeTower][]
 - [Fluxguard][] (Formerly [Versionista][])
 - [Follow That Page][]
+- [Gainflow][]
 - [OnWebChange][]
 - [PageFreezer][]
 - [PageCrawl][]
@@ -95,6 +96,7 @@ related or neighboring rights to this work.
    [diffengine]: https://github.com/DocNow/diffengine
    [nytdiff]: https://bsky.app/profile/nytdiff.bsky.social
    [nytdiff-code]: https://github.com/j-e-d/NYTdiff
+   [gainflow]: https://docs.gainflow.ai/features/monitors
    [onwebchange]: https://onwebchange.com/
    [thewebwatcher]: http://www.thewebwatcher.com/
    [changed.online]: https://changed.online/
