@@ -33,9 +33,11 @@ For a more in-depth comparison of these tools, please see our [Google Spreadshee
 - [EDGI Web Monitoring][edgi-webmon]
 - [Huginn][].
 - [Klaxon][]. [code][klaxon-code]
+- [n8n Website Change Monitor][n8n-website-change-monitor]. Free n8n workflow (MIT) that e-mails a diff image when a page's screenshot changes; the screenshots come from a pay-per-result hosted service.
 - [NewsDiffs][]. [code][newsdiffs-code]
 - [NYTdiff][]. [code][nytdiff-code]
 - [Pagelyzer][]. [code][pagelyzer-code]
+- [shiftdiff][]. Python library and CLI (MIT) for screenshot diffs that aligns rows first, so content pushed down by an inserted banner isn't reported as changed.
 - [Time Machine][timemachine-code]
 - [Website Change Monitor][website-change-monitor].
 
@@ -112,4 +114,6 @@ related or neighboring rights to this work.
    [timemachine-code]: https://bitbucket.org/metamorfozis/news
    [website-change-monitor]: https://github.com/JuanmaMenendez/website-change-monitor
    [changedetection.io]: https://changedetection.io/
+   [n8n-website-change-monitor]: https://github.com/Zapparelo/n8n-website-change-monitor
+   [shiftdiff]: https://github.com/Zapparelo/shiftdiff
 
