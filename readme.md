@@ -55,6 +55,7 @@ Closed source unless indicated otherwise.
 - [OnWebChange][]
 - [PageFreezer][]
 - [PageCrawl][]
+- [Relvato][]
 - [TheWebWatcher][] :beer:
 - [VisualPing][] Has [chrome browser extension][visualping-chrome].
 - [Wachete][]
@@ -92,6 +93,7 @@ related or neighboring rights to this work.
    [diffbot]: https://www.diffbot.com/
    [pagecrawl]: https://pagecrawl.io/
    [pagefreezer]: https://www.pagefreezer.com/
+   [relvato]: https://www.relvato.com/
    [diffengine]: https://github.com/DocNow/diffengine
    [nytdiff]: https://bsky.app/profile/nytdiff.bsky.social
    [nytdiff-code]: https://github.com/j-e-d/NYTdiff
