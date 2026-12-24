@@ -59,6 +59,7 @@ Closed source unless indicated otherwise.
 - [VisualPing][] Has [chrome browser extension][visualping-chrome].
 - [Wachete][]
 - [WatchThatPage][]
+- [Website Screenshot World][]. Scheduled full-page screenshots with visual change detection and email alerts.
 
 ## Content Extraction
 
@@ -112,4 +113,5 @@ related or neighboring rights to this work.
    [timemachine-code]: https://bitbucket.org/metamorfozis/news
    [website-change-monitor]: https://github.com/JuanmaMenendez/website-change-monitor
    [changedetection.io]: https://changedetection.io/
+   [website screenshot world]: https://www.websitescreenshotworld.com/use-cases/website-change-monitoring
 
