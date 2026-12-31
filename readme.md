@@ -55,6 +55,7 @@ Closed source unless indicated otherwise.
 - [OnWebChange][]
 - [PageFreezer][]
 - [PageCrawl][]
+- [Scoutlio][] Watches pages and prices and alerts by email, Slack or webhook with a one-line AI summary of each change. Has [Chrome extension][scoutlio-chrome].
 - [TheWebWatcher][] :beer:
 - [VisualPing][] Has [chrome browser extension][visualping-chrome].
 - [Wachete][]
@@ -91,6 +92,8 @@ related or neighboring rights to this work.
    [follow that page]: https://www.followthatpage.com/
    [diffbot]: https://www.diffbot.com/
    [pagecrawl]: https://pagecrawl.io/
+   [scoutlio]: https://scoutlio.com/
+   [scoutlio-chrome]: https://chromewebstore.google.com/detail/flpkpimjcjoaekidiiidnjondfemlcfh
    [pagefreezer]: https://www.pagefreezer.com/
    [diffengine]: https://github.com/DocNow/diffengine
    [nytdiff]: https://bsky.app/profile/nytdiff.bsky.social
