@@ -50,6 +50,7 @@ Closed source unless indicated otherwise.
 - [ChangeFlow][] (Fomerly [Trackly])
 - [changedetection.io][]. Also available under the Apache License (2.0).
 - [ChangeTower][]
+- [Dropify][] Watches official artist and brand merch stores only. Alerts on drops, restocks, sell-outs and price changes by email, Discord, app or web push. Free plan.
 - [Fluxguard][] (Formerly [Versionista][])
 - [Follow That Page][]
 - [OnWebChange][]
@@ -112,4 +113,5 @@ related or neighboring rights to this work.
    [timemachine-code]: https://bitbucket.org/metamorfozis/news
    [website-change-monitor]: https://github.com/JuanmaMenendez/website-change-monitor
    [changedetection.io]: https://changedetection.io/
+   [dropify]: https://dropify.cloud/
 
